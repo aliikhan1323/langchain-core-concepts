@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+__pycache__/
+.env
+*.pyc
+.ipynb_checkpoints/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables (IMPORTANT - API KEYS)
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
